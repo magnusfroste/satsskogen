@@ -4,7 +4,7 @@
 |---|---|
 | Titel | Satsskogen – hitta predikat, subjekt, objekt och adverbial |
 | Kort beskrivning | Läs meningen och tryck på rätt satsdel. Svenska åk 7–9. |
-| URL | https://satsskogen.shipholm.dev (branded: https://satsskogen.skolappar.com efter godkännande) |
+| URL | https://satsskogen.shipholm.dev (branded: https://satsskogen.skolappar.org efter godkännande) |
 | Ämne | Språk |
 | Årskurs | 7–9 |
 | Typ | Spel |
