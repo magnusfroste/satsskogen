@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<title>Satsskogen – hitta predikat, subjekt, objekt och adverbial, svenska åk 7–9</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Träna satsdelar: läs en mening och tryck på predikatet, subjektet, objektet eller adverbialet. Svenska åk 7–9.">
+<meta name="theme-color" content="#FBF7EF">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header id="hud">
+  <div id="hudVanster">
+    <span id="nivaText">Nivå 1</span>
+    <span class="stjarna" aria-hidden="true">⭐</span><span id="stjarnText" aria-label="stjärnor i denna nivå">0</span>
+  </div>
+  <div id="prickar" aria-hidden="true"></div>
+  <button id="ljud" type="button" aria-label="Stäng av ljudet" aria-pressed="true">🔊</button>
+</header>
+<div id="framsteg"></div>
+
+<main id="spel" hidden>
+  <section id="fraga" aria-live="polite">
+    <span id="satsdelNamn" class="satsdel">Predikat</span>
+    <p id="fragaText">Tryck på predikatet.</p>
+    <p id="tipsText">Predikatet är verbet – det berättar vad någon gör.</p>
+  </section>
+
+  <section id="sats" aria-label="meningen">
+    <div id="ordRad"></div>
+    <span id="punkt" aria-hidden="true">.</span>
+  </section>
+
+  <div id="svarRad" aria-live="polite"></div>
+
+  <div id="botten">
+    <svg id="kotten" viewBox="0 0 120 130" aria-hidden="true"></svg>
+    <div id="aterkoppling" aria-live="polite"></div>
+    <div id="visning" aria-hidden="true"></div>
+  </div>
+</main>
+
+<section id="startskarm">
+  <div class="start-inner">
+    <svg id="kottenStart" viewBox="0 0 120 130" aria-hidden="true"></svg>
+    <h1>Satsskogen</h1>
+    <p class="ingress">En mening i taget. Läs den och tryck på det ord som är rätt satsdel –
+      predikat, subjekt, objekt eller adverbial.</p>
+    <ul class="sa-funkar">
+      <li>Predikatet är verbet: <em>läser</em>.</li>
+      <li>Subjektet gör något: <em>Flickan</em>.</li>
+      <li>Objektet får något gjort med sig: <em>boken</em>.</li>
+      <li>Adverbialet säger när, var eller hur: <em>igår</em>.</li>
+    </ul>
+    <button id="play" type="button">Spela</button>
+    <details class="larare">
+      <summary>För lärare</summary>
+      <p><strong>Ämne och år:</strong> Svenska, åk 7–9. Fyra nivåer med sex meningar var,
+        24 uppgifter på en runda – cirka tre minuter per nivå.</p>
+      <p><strong>Lgr22:</strong> SV.7-9.1.6 – ”Språkliga strukturer och normer. Stavning,
+        meningsbyggnad, styckeindelning och olika typer av textbindning. Ordklasser och
+        satsdelar.” (Skolverket, centralt innehåll Svenska åk 7–9.)</p>
+      <p>Nivå 1 tränar predikatet, nivå 2 subjektet, nivå 3 objektet och nivå 4 adverbialet.
+        Meningarna är valda så att varje satsdel är ett enda ord och bara ett ord kan vara rätt.
+        Fel svar kostar ingen stjärna: appen förklarar och eleven provar igen; efter två försök
+        lyser rätt ord. Stjärnan ges när svaret sitter på första försöket.</p>
+      <p>Ingen inloggning, ingen reklam, inga länkar ut, inga uppgifter om barn sparas.</p>
+    </details>
+  </div>
+</section>
+
+<div id="klart" hidden>
+  <div class="klart-inner">
+    <p id="klartStjarnor" class="klart-stjarnor">⭐</p>
+    <h2 id="klartTitel">Nivå 1 klar!</h2>
+    <p id="klartText"></p>
+    <button id="klartKnapp" type="button">Nästa nivå</button>
+    <button id="klartIgen" type="button" class="svag">Spela nivån igen</button>
+  </div>
+</div>
+
+<script src="ljud/lines.js"></script>
+<script src="ljud/rosten.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="https://www.skolappar.com/kotten.js" defer></script>
+</body>
+</html>
