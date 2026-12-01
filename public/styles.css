@@ -37,7 +37,7 @@ body {
 }
 
 /* ---------- HUD ---------- */
-#hud { display: flex; align-items: center; gap: 12px; padding: 10px clamp(12px, 3vw, 26px) 6px; }
+#hud { display: flex; align-items: center; gap: 12px; padding: 10px clamp(12px, 3vw, 26px) 6px calc(88px + env(safe-area-inset-left)); }
 #hudVanster { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: clamp(17px, 2.4vw, 22px); }
 #stjarnText { min-width: 1.4em; }
 #prickar { display: flex; gap: 6px; margin: 0 auto; }
